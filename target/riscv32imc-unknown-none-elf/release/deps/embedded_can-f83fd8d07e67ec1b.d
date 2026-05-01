@@ -1,0 +1,10 @@
+C:\Users\robert.adams\no_std-training\intro\http-client\target\riscv32imc-unknown-none-elf\release\deps\embedded_can-f83fd8d07e67ec1b.d: C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-can-0.4.1\src\lib.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-can-0.4.1\src\blocking.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-can-0.4.1\src\nb.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-can-0.4.1\src\id.rs
+
+C:\Users\robert.adams\no_std-training\intro\http-client\target\riscv32imc-unknown-none-elf\release\deps\libembedded_can-f83fd8d07e67ec1b.rlib: C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-can-0.4.1\src\lib.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-can-0.4.1\src\blocking.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-can-0.4.1\src\nb.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-can-0.4.1\src\id.rs
+
+C:\Users\robert.adams\no_std-training\intro\http-client\target\riscv32imc-unknown-none-elf\release\deps\libembedded_can-f83fd8d07e67ec1b.rmeta: C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-can-0.4.1\src\lib.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-can-0.4.1\src\blocking.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-can-0.4.1\src\nb.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-can-0.4.1\src\id.rs
+
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-can-0.4.1\src\lib.rs:
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-can-0.4.1\src\blocking.rs:
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-can-0.4.1\src\nb.rs:
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-can-0.4.1\src\id.rs:

@@ -1,0 +1,10 @@
+C:\Users\robert.adams\no_std-training\intro\http-client\target\riscv32imc-unknown-none-elf\debug\deps\fugit-d0b0d92bde84b8a3.d: C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fugit-0.3.7\src\lib.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fugit-0.3.7\src\aliases.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fugit-0.3.7\src\duration.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fugit-0.3.7\src\helpers.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fugit-0.3.7\src\instant.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fugit-0.3.7\src\rate.rs
+
+C:\Users\robert.adams\no_std-training\intro\http-client\target\riscv32imc-unknown-none-elf\debug\deps\libfugit-d0b0d92bde84b8a3.rmeta: C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fugit-0.3.7\src\lib.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fugit-0.3.7\src\aliases.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fugit-0.3.7\src\duration.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fugit-0.3.7\src\helpers.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fugit-0.3.7\src\instant.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fugit-0.3.7\src\rate.rs
+
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fugit-0.3.7\src\lib.rs:
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fugit-0.3.7\src\aliases.rs:
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fugit-0.3.7\src\duration.rs:
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fugit-0.3.7\src\helpers.rs:
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fugit-0.3.7\src\instant.rs:
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fugit-0.3.7\src\rate.rs:

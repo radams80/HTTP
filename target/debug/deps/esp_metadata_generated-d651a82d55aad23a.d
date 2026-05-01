@@ -1,0 +1,9 @@
+C:\Users\robert.adams\no_std-training\intro\http-client\target\debug\deps\esp_metadata_generated-d651a82d55aad23a.d: C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-metadata-generated-0.3.0\src\lib.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-metadata-generated-0.3.0\src\_generated_esp32c3.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-metadata-generated-0.3.0\src\_build_script_utils.rs
+
+C:\Users\robert.adams\no_std-training\intro\http-client\target\debug\deps\libesp_metadata_generated-d651a82d55aad23a.rlib: C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-metadata-generated-0.3.0\src\lib.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-metadata-generated-0.3.0\src\_generated_esp32c3.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-metadata-generated-0.3.0\src\_build_script_utils.rs
+
+C:\Users\robert.adams\no_std-training\intro\http-client\target\debug\deps\libesp_metadata_generated-d651a82d55aad23a.rmeta: C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-metadata-generated-0.3.0\src\lib.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-metadata-generated-0.3.0\src\_generated_esp32c3.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-metadata-generated-0.3.0\src\_build_script_utils.rs
+
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-metadata-generated-0.3.0\src\lib.rs:
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-metadata-generated-0.3.0\src\_generated_esp32c3.rs:
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-metadata-generated-0.3.0\src\_build_script_utils.rs:

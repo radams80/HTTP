@@ -1,0 +1,8 @@
+C:\Users\robert.adams\no_std-training\intro\http-client\target\riscv32imc-unknown-none-elf\debug\deps\esp_radio_rtos_driver-3a4995754717ccfa.d: C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-radio-rtos-driver-0.2.0\src\lib.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-radio-rtos-driver-0.2.0\src\queue.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-radio-rtos-driver-0.2.0\src\semaphore.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-radio-rtos-driver-0.2.0\src\timer.rs
+
+C:\Users\robert.adams\no_std-training\intro\http-client\target\riscv32imc-unknown-none-elf\debug\deps\libesp_radio_rtos_driver-3a4995754717ccfa.rmeta: C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-radio-rtos-driver-0.2.0\src\lib.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-radio-rtos-driver-0.2.0\src\queue.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-radio-rtos-driver-0.2.0\src\semaphore.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-radio-rtos-driver-0.2.0\src\timer.rs
+
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-radio-rtos-driver-0.2.0\src\lib.rs:
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-radio-rtos-driver-0.2.0\src\queue.rs:
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-radio-rtos-driver-0.2.0\src\semaphore.rs:
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-radio-rtos-driver-0.2.0\src\timer.rs:

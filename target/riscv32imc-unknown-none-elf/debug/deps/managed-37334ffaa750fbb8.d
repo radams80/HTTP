@@ -1,0 +1,9 @@
+C:\Users\robert.adams\no_std-training\intro\http-client\target\riscv32imc-unknown-none-elf\debug\deps\managed-37334ffaa750fbb8.d: C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\managed-0.8.0\src\lib.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\managed-0.8.0\src\object.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\managed-0.8.0\src\slice.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\managed-0.8.0\src\slotmap.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\managed-0.8.0\src\map.rs
+
+C:\Users\robert.adams\no_std-training\intro\http-client\target\riscv32imc-unknown-none-elf\debug\deps\libmanaged-37334ffaa750fbb8.rmeta: C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\managed-0.8.0\src\lib.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\managed-0.8.0\src\object.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\managed-0.8.0\src\slice.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\managed-0.8.0\src\slotmap.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\managed-0.8.0\src\map.rs
+
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\managed-0.8.0\src\lib.rs:
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\managed-0.8.0\src\object.rs:
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\managed-0.8.0\src\slice.rs:
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\managed-0.8.0\src\slotmap.rs:
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\managed-0.8.0\src\map.rs:

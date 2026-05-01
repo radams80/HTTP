@@ -1,0 +1,10 @@
+C:\Users\robert.adams\no_std-training\intro\http-client\target\release\deps\somni_parser-5d5e8bb74bfac9d3.d: C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\somni-parser-0.2.0\src\lib.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\somni-parser-0.2.0\src\ast.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\somni-parser-0.2.0\src\lexer.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\somni-parser-0.2.0\src\parser.rs
+
+C:\Users\robert.adams\no_std-training\intro\http-client\target\release\deps\libsomni_parser-5d5e8bb74bfac9d3.rlib: C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\somni-parser-0.2.0\src\lib.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\somni-parser-0.2.0\src\ast.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\somni-parser-0.2.0\src\lexer.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\somni-parser-0.2.0\src\parser.rs
+
+C:\Users\robert.adams\no_std-training\intro\http-client\target\release\deps\libsomni_parser-5d5e8bb74bfac9d3.rmeta: C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\somni-parser-0.2.0\src\lib.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\somni-parser-0.2.0\src\ast.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\somni-parser-0.2.0\src\lexer.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\somni-parser-0.2.0\src\parser.rs
+
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\somni-parser-0.2.0\src\lib.rs:
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\somni-parser-0.2.0\src\ast.rs:
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\somni-parser-0.2.0\src\lexer.rs:
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\somni-parser-0.2.0\src\parser.rs:

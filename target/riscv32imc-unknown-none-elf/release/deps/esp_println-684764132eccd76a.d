@@ -1,0 +1,12 @@
+C:\Users\robert.adams\no_std-training\intro\http-client\target\riscv32imc-unknown-none-elf\release\deps\esp_println-684764132eccd76a.d: C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-println-0.16.1\src\lib.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-println-0.16.1\src\logger.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-println-0.16.1\src\../README.md C:\Users\robert.adams\no_std-training\intro\http-client\target\riscv32imc-unknown-none-elf\release\build\esp-println-b667f4a288fa12df\out\log_filter.rs
+
+C:\Users\robert.adams\no_std-training\intro\http-client\target\riscv32imc-unknown-none-elf\release\deps\libesp_println-684764132eccd76a.rlib: C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-println-0.16.1\src\lib.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-println-0.16.1\src\logger.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-println-0.16.1\src\../README.md C:\Users\robert.adams\no_std-training\intro\http-client\target\riscv32imc-unknown-none-elf\release\build\esp-println-b667f4a288fa12df\out\log_filter.rs
+
+C:\Users\robert.adams\no_std-training\intro\http-client\target\riscv32imc-unknown-none-elf\release\deps\libesp_println-684764132eccd76a.rmeta: C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-println-0.16.1\src\lib.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-println-0.16.1\src\logger.rs C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-println-0.16.1\src\../README.md C:\Users\robert.adams\no_std-training\intro\http-client\target\riscv32imc-unknown-none-elf\release\build\esp-println-b667f4a288fa12df\out\log_filter.rs
+
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-println-0.16.1\src\lib.rs:
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-println-0.16.1\src\logger.rs:
+C:\Users\robert.adams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\esp-println-0.16.1\src\../README.md:
+C:\Users\robert.adams\no_std-training\intro\http-client\target\riscv32imc-unknown-none-elf\release\build\esp-println-b667f4a288fa12df\out\log_filter.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\robert.adams\\no_std-training\\intro\\http-client\\target\\riscv32imc-unknown-none-elf\\release\\build\\esp-println-b667f4a288fa12df\\out
